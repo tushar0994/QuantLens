@@ -1,0 +1,175 @@
+You are a Senior Quantitative Researcher and Machine Learning Engineer.
+
+Extend QuantLens.
+
+Integrate all new modules with the existing codebase.
+
+------------------------------------------------
+
+MODULE 5: BACKTESTING ENGINE
+
+Create:
+
+src/backtester.py
+
+Allow users to test rule-based trading strategies.
+
+Example:
+
+BUY:
+
+RSI < 30
+
+SELL:
+
+RSI > 70
+
+Support:
+
+- Long-only strategies
+- Transaction costs
+- Initial capital
+
+Metrics:
+
+- Total Return
+- CAGR
+- Sharpe Ratio
+- Sortino Ratio
+- Maximum Drawdown
+- Profit Factor
+- Win Rate
+- Average Trade Return
+
+Generate:
+
+- Equity Curve
+- Drawdown Curve
+
+Use vectorized calculations where possible.
+
+------------------------------------------------
+
+MODULE 6: MACHINE LEARNING
+
+Create:
+
+src/ml_model.py
+
+Goal:
+
+Predict future market direction.
+
+Target:
+
+future_close = close.shift(-3)
+
+1 = future_close > current_close
+
+0 = future_close <= current_close
+
+------------------------------------------------
+
+FEATURES
+
+Use all engineered features created previously.
+
+------------------------------------------------
+
+MODELS
+
+1. Logistic Regression
+2. Random Forest
+
+Use:
+
+Time Series Split
+
+Avoid:
+
+Data Leakage
+
+------------------------------------------------
+
+MODEL EVALUATION
+
+Generate:
+
+- Accuracy
+- Precision
+- Recall
+- F1 Score
+- ROC AUC
+
+Generate:
+
+- Confusion Matrix
+- Feature Importance
+
+------------------------------------------------
+
+AI PREDICTOR PAGE
+
+Create dashboard page:
+
+AI Predictor
+
+Display:
+
+Probability of Up Move
+
+Probability of Down Move
+
+Example:
+
+Bullish Probability = 67%
+
+Bearish Probability = 33%
+
+------------------------------------------------
+
+STRATEGY LAB PAGE
+
+Create dashboard page:
+
+Strategy Lab
+
+User should be able to:
+
+- Select RSI Thresholds
+- Select Moving Average Parameters
+- Select Contract
+
+Run strategy.
+
+Display:
+
+- Equity Curve
+- Drawdown Curve
+- Trade Statistics
+- Performance Metrics
+
+------------------------------------------------
+
+FINAL DASHBOARD
+
+Pages:
+
+1. Market Overview
+2. Research Analytics
+3. Signal Discovery
+4. Strategy Lab
+5. AI Predictor
+
+------------------------------------------------
+
+FINAL GOAL
+
+The final product should resemble a professional futures-market quantitative research platform used by analysts and traders.
+
+Prioritize:
+
+- Maintainability
+- Performance
+- Professional design
+- Real-world quantitative research workflow

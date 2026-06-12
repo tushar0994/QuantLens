@@ -1,0 +1,255 @@
+You are a Senior Quantitative Researcher, Quant Developer, and Full-Stack Engineer.
+
+I am a Futures First intern building a professional quantitative research platform for futures markets.
+
+Project Name:
+
+QuantLens – AI-Powered Futures Market Research Platform
+
+DATASET
+
+The uploaded files are:
+
+FFc1.csv
+SRAc1.csv
+
+Both files contain 10-minute OHLCV futures market data from 2019–2026.
+
+IMPORTANT:
+
+Use only data between:
+
+2022-01-01
+and
+2025-12-31
+
+Ignore all rows outside this range.
+
+Columns:
+
+#RIC
+Alias Underlying RIC
+Domain
+Date-Time
+GMT Offset
+Type
+Open
+High
+Low
+Last
+Volume
+
+Rename:
+
+Last → Close
+
+------------------------------------------------
+
+PROJECT OBJECTIVE
+
+Build a professional quantitative research platform similar to tools used by quantitative researchers, proprietary trading firms, and futures trading desks.
+
+This is NOT a stock prediction project.
+
+This is a quantitative market research platform.
+
+------------------------------------------------
+
+PROJECT STRUCTURE
+
+Create:
+
+QuantLens/
+
+├── data/
+│
+├── src/
+│   ├── data_loader.py
+│   ├── feature_engineering.py
+│   ├── market_research.py
+│   ├── signal_discovery.py
+│
+├── dashboard/
+│   └── app.py
+│
+├── reports/
+│
+├── requirements.txt
+│
+└── README.md
+
+------------------------------------------------
+
+MODULE 1: DATA PIPELINE
+
+Requirements:
+
+1. Load FFc1.csv and SRAc1.csv
+2. Filter only 2022–2025 data
+3. Convert Date-Time to datetime
+4. Sort chronologically
+5. Remove duplicates
+6. Remove missing OHLC rows
+7. Generate data quality report
+
+Report should include:
+
+- Row Count
+- Missing Values
+- Duplicate Count
+- Date Range
+- Contract Names
+
+------------------------------------------------
+
+MODULE 2: FEATURE ENGINEERING
+
+Create professional quantitative features.
+
+PRICE FEATURES
+
+- candle_body
+- candle_range
+- upper_wick
+- lower_wick
+
+RETURNS
+
+- return_1
+- return_3
+- return_5
+- return_10
+
+TREND
+
+- SMA_5
+- SMA_10
+- SMA_20
+
+- EMA_10
+- EMA_20
+
+VOLATILITY
+
+- rolling_std_10
+- rolling_std_20
+- ATR
+
+VOLUME
+
+- volume_ma
+- volume_ratio
+- volume_change
+
+TECHNICAL INDICATORS
+
+- RSI
+- MACD
+- Bollinger Bands
+
+Create reusable functions.
+
+------------------------------------------------
+
+MODULE 3: MARKET RESEARCH ENGINE
+
+Build a quantitative analytics engine.
+
+Calculate:
+
+1. Hourly Returns
+2. Daily Returns
+3. Monthly Returns
+4. Hourly Volatility
+5. Hourly Volume Analysis
+
+Research Questions:
+
+- Which trading hour generates highest average return?
+- Which trading hour generates highest volatility?
+- Which trading hour generates highest volume?
+- Which weekday performs best?
+- Which weekday is most volatile?
+
+Create Plotly visualizations:
+
+- Price History
+- Volume History
+- Return Distribution
+- Hourly Return Heatmap
+- Hourly Volatility Heatmap
+- Weekday Performance Charts
+
+------------------------------------------------
+
+MODULE 4: SIGNAL DISCOVERY ENGINE
+
+Build a hypothesis-testing framework.
+
+Evaluate:
+
+1. RSI < 30
+2. RSI > 70
+3. EMA10 > EMA20
+4. EMA10 < EMA20
+5. Volume > 2 × Average Volume
+
+For each signal calculate:
+
+- Occurrences
+- Win Rate
+- Average Future Return
+- Median Future Return
+- Standard Deviation
+
+Future returns should be evaluated over:
+
+- Next 3 candles
+- Next 6 candles
+
+Generate a ranked signal table.
+
+------------------------------------------------
+
+STREAMLIT DASHBOARD
+
+Create a professional dashboard.
+
+Pages:
+
+1. Market Overview
+2. Research Analytics
+3. Signal Discovery
+
+Requirements:
+
+- Dark Professional Theme
+- Sidebar Navigation
+- Interactive Filters
+- Contract Selection
+- Plotly Charts
+
+The interface should resemble a lightweight Bloomberg / Quant Research terminal.
+
+------------------------------------------------
+
+CODE QUALITY
+
+- Modular
+- Production quality
+- Error handling
+- Professional documentation
+- Fast execution
+- Clean architecture
+
+DO NOT BUILD MACHINE LEARNING YET.
+
+DO NOT BUILD BACKTESTING YET.
+
+Focus only on:
+
+Data Pipeline
+Feature Engineering
+Research Analytics
+Signal Discovery
+Dashboard

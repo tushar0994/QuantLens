@@ -1,0 +1,22 @@
+kind = "web"
+previewPath = "/"
+title = "QuantLens"
+version = "1.0.0"
+id = "artifacts/quantlens"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23229
+
+[services.development]
+run = "cd /home/runner/workspace/artifacts/quantlens/QuantLens && streamlit run dashboard/app.py --server.port 23229 --server.address 0.0.0.0 --server.headless true --server.enableCORS false --server.enableXsrfProtection false"
+
+[services.env]
+PORT = "23229"
+BASE_PATH = "/"
